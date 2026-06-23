@@ -1,0 +1,6 @@
+
+__pycache__/
+.ipynb_checkpoints/
+venv/
+*.db
+HIGGS.csv.gz
